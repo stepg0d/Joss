@@ -448,14 +448,25 @@ int main(void)
             break;
         case 2:
             tampilkanData();
+            break;
         case 3:
-            tampilkanData();
+            cariPelanggan();
+            break;
         case 4:
-            tampilkanData();
+            ubahPelanggan();
+            break;
         case 5:
-            tampilkanData();
+            hapusPelanggan();
+            break;
         case 6:
-            tampilkanData();
+            prosesAntrean();
+            break;
+        case 7:
+            simpanData();
+            break;
+        case 8:
+            bacaData();
+            break;
         case 9:
             tampilkanLaporan();
             break;
