@@ -9,6 +9,8 @@ int main (void)
     y= *px;
 
     printf("Alamat x : %p", (void * )&x);
+    printf("Isi px : %p", (void *)px);
+
 
     return 0;
 }
